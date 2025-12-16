@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ماهان شاپ | تجربه خرید مدرن</title>
+    
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar bg-dark text-white py-1 text-center small">
+        <span class="opacity-75">ارسال رایگان برای سفارش‌های بالای ۵ میلیون تومان 🚀</span>
+    </div>
+
+    <nav class="navbar navbar-expand-lg fixed-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand fw-black text-primary d-flex align-items-center gap-2" href="#">
+                <span class="brand-logo"><i class="fa-brands fa-apple"></i></span> ماهان شاپ
+            </a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#">خانه</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">محصولات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">لوازم جانبی</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">درباره ما</a></li>
+                </ul>
+                <div class="nav-actions d-flex align-items-center gap-3 mt-3 mt-lg-0">
+                    <a href="#" class="action-icon" title="جستجو"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="action-icon position-relative" title="سبد خرید">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="badge-dot"></span>
+                    </a>
+                    <div class="d-flex align-items-center gap-2">
+                        <a href="#" class="btn btn-primary-soft btn-sm px-3">ورود</a>
+                        <a href="#" class="btn btn-outline-primary btn-sm px-3">ثبت نام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-wrapper position-relative overflow-hidden mt-5 pt-5">
+        <div id="heroCarousel" class="carousel slide carousel-fade w-100" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active" data-bs-interval="6000">
+                    <div class="container h-100">
+                        <div class="row align-items-center h-100 flex-column-reverse flex-lg-row py-5">
+                            <div class="col-lg-6 text-center text-lg-start slide-content">
+                                <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2 rounded-pill fw-bold slide-element">جدیدترین محصول</span>
+                                <h1 class="display-3 fw-black mb-3 slide-element">آیفون 17 پرو مکس</h1>
+                                <p class="lead text-muted mb-4 slide-element">بدنه تیتانیومی، تراشه جدید و دوربین‌هایی که مرزهای عکاسی را جابجا می‌کنند.</p>
+                                <div class="d-flex gap-3 justify-content-center justify-content-lg-start slide-element">
+                                    <button class="btn btn-primary shadow-lg">خرید کنید</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 text-center slide-image-container">
+                                <div class="slide-element">
+                                    <img src="./Source/iPhone-17-Pro-PNG.png" class="img-fluid hero-img floating-anim" alt="iPhone 15">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-item" data-bs-interval="6000">
+                    <div class="container h-100">
+                        <div class="row align-items-center h-100 flex-column-reverse flex-lg-row py-5">
+                            <div class="col-lg-6 text-center text-lg-start slide-content">
+                                <span class="badge bg-warning-subtle text-warning-emphasis mb-3 px-3 py-2 rounded-pill fw-bold slide-element">هوش مصنوعی</span>
+                                <h1 class="display-3 fw-black mb-3 slide-element">Galaxy S24 Ultra</h1>
+                                <p class="lead text-muted mb-4 slide-element">دنیای خود را با Galaxy AI متحول کنید. زوم فضایی و قلم S-Pen هوشمندتر از همیشه.</p>
+                                <div class="d-flex gap-3 justify-content-center justify-content-lg-start slide-element">
+                                    <button class="btn btn-dark shadow-lg">خرید کنید</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 text-center slide-image-container">
+                                <div class="slide-element">
+                                    <img src="./Source/Samsung-Galaxy-S24-Ultra-Colors-PNG.png" class="img-fluid hero-img floating-anim" alt="Samsung">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon filter-invert"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon filter-invert"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Categories -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5" data-aos="fade-up">
+                <div>
+                    <span class="text-primary fw-bold small text-uppercase spacing-2">دسته بندی ها</span>
+                    <h2 class="fw-black mt-2">چه چیزی نیاز دارید؟</h2>
+                </div>
+                <a href="#" class="btn btn-outline-dark px-4 d-none d-md-inline-flex">مشاهده همه</a>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6 col-md-12" data-aos="fade-left">
+                    <a href="#" class="category-card-pro">
+                        <img src="/Source/banner1.png" alt="Mobiles">
+                        <div class="cat-glass-info">
+                            <div>
+                                <h5 class="cat-title">گوشی موبایل</h5>
+                            </div>
+                            <div class="cat-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <a href="#" class="category-card-pro">
+                        <img src="/Source/banner3.png" alt="Accessories">
+                        <div class="cat-glass-info">
+                            <h5 class="cat-title">لوازم جانبی</h5>
+                            <div class="cat-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-right" data-aos-delay="200">
+                    <div class="d-flex flex-column gap-4 h-100">
+                        <a href="#" class="category-card-pro" style="height: 130px;">
+                            <img src="/Source/banner2.png" alt="Headphones">
+                            <div class="cat-glass-info p-2">
+                                <h6 class="cat-title fs-6">هدفون و صوتی</h6>
+                                <div class="cat-arrow" style="width: 25px; height: 25px; font-size: 0.8rem;"><i class="fa-solid fa-arrow-left"></i></div>
+                            </div>
+                        </a>
+                        <a href="#" class="category-card-pro" style="height: 130px;">
+                            <img src="/Source/banner4.png" alt="Watches">
+                            <div class="cat-glass-info p-2">
+                                <h6 class="cat-title fs-6">ساعت هوشمند</h6>
+                                <div class="cat-arrow" style="width: 25px; height: 25px; font-size: 0.8rem;"><i class="fa-solid fa-arrow-left"></i></div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newest Products -->
+    <section class="container py-5">
+        <div class="text-start mb-5" data-aos="fade-up">
+            <h2 class="fw-black">جدیدترین محصولات</h2>
+            <p class="text-muted">انتخاب مشتریان هوشمند ما</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="product-card-modern h-100">
+                    <div class="color-options">
+                        <span class="color-dot" style="background-color: #212529;"></span>
+                        <span class="color-dot" style="background-color: #0d6efd;"></span>
+                    </div>
+                    <div class="img-container mb-3">
+                        <img src="/Source/Iphone 13.png" class="img-fluid" alt="Product">
+                    </div>
+                    <div class="card-details">
+                        <span class="badge bg-light text-dark mb-2">اپل</span>
+                        <h6 class="fw-bold text-truncate">آیفون ۱۳ حافظه ۱۲۸</h6>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                            <span class="price fw-bold text-primary">۳۵,۰۰۰,۰۰۰ ت</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="product-card-modern h-100">
+                    <div class="color-options">
+                        <span class="color-dot" style="background-color: #a3cfbb;"></span>
+                        <span class="color-dot" style="background-color: #6f42c1;"></span>
+                        <span class="color-dot" style="background-color: #fff;"></span>
+                    </div>
+                    <div class="img-container mb-3">
+                        <img src="/Source/A54 5G.png" class="img-fluid" alt="Product">
+                    </div>
+                    <div class="card-details">
+                        <span class="badge bg-light text-dark mb-2">سامسونگ</span>
+                        <h6 class="fw-bold text-truncate">گلکسی A54 5G</h6>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                            <span class="price fw-bold text-primary">۱۵,۲۰۰,۰۰۰ ت</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-card-modern position-relative h-100">
+                    <div class="color-options">
+                        <span class="color-dot" style="background-color: #000;"></span>
+                    </div>
+                    <span class="badge bg-danger position-absolute top-0 start-0 m-3 rounded-2">10%</span>
+                    <div class="img-container mb-3">
+                        <img src="/Source/THUMB_001-galaxy-watch6-graphite-40mm-front.jpg" class="img-fluid" alt="Product">
+                    </div>
+                    <div class="card-details">
+                        <span class="badge bg-light text-dark mb-2">سامسونگ</span>
+                        <h6 class="fw-bold text-truncate">گلکسی واچ ۶</h6>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                            <div class="d-flex flex-column align-items-end">
+                                <span class="text-muted text-decoration-line-through x-small">۹,۰۰۰,۰۰۰</span>
+                                <span class="price fw-bold text-primary">۸,۱۰۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="product-card-modern h-100">
+                    <div class="color-options">
+                        <span class="color-dot" style="background-color: #fff;"></span>
+                    </div>
+                    <div class="img-container mb-3">
+                        <img src="/Source/Untitled-design-6-Picsart-AiImageEnhancer-1.png.webp" class="img-fluid" alt="Product">
+                    </div>
+                    <div class="card-details">
+                        <span class="badge bg-light text-dark mb-2">اپل</span>
+                        <h6 class="fw-bold text-truncate">ایرپاد پرو ۲</h6>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                            <span class="price fw-bold text-primary">۹,۸۰۰,۰۰۰ ت</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deal Section -->
+    <section class="py-5 offer-bg-gradient text-white position-relative overflow-hidden">
+        <div class="offer-glow"></div>
+        <div class="container position-relative z-1">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0 text-center" data-aos="zoom-in">
+                    <img src="/Source/Iphonecase.png" class="img-fluid floating-anim" alt="Special Offer" style="filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5)); transform: scale(1.1);">
+                </div>
+                <div class="col-lg-7 text-center text-lg-start" data-aos="fade-right">
+                    <span class="text-info fw-bold text-uppercase spacing-2">پیشنهاد شگفت‌انگیز</span>
+                    <h2 class="display-4 text-white fw-black mt-2 mb-4"> قاب های گوشی با تخفیف ویژه</h2>
+                    <p class="lead text-white-50 mb-4">انواع قاب های آیفون، سامسونگ و سایر گوشی های هوشمند با طرح ها مختلف و تخفیف ویژه.</p>
+                    
+                    <div class="d-flex justify-content-center justify-content-lg-start gap-3 mb-5" id="countdown">
+                        <div class="timer-box-glass text-center">
+                            <span class="d-block h3 fw-bold mb-0" id="hours">12</span>
+                            <small class="text-uppercase text-white-50 small">ساعت</small>
+                        </div>
+                        <div class="timer-box-glass text-center">
+                            <span class="d-block h3 fw-bold mb-0" id="minutes">45</span>
+                            <small class="text-uppercase text-white-50 small">دقیقه</small>
+                        </div>
+                        <div class="timer-box-glass text-center">
+                            <span class="d-block h3 fw-bold mb-0" id="seconds">30</span>
+                            <small class="text-uppercase text-white-50 small">ثانیه</small>
+                        </div>
+                    </div>
+                    <button class="btn btn-warning text-dark shadow-lg px-5 py-3">خرید با ۳۰٪ تخفیف</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers (Swiper) -->
+    <section class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4" data-aos="fade-up">
+            <h3 class="fw-bold">محصولات پرفروش</h3>
+            <div class="swiper-nav-btns d-flex gap-2">
+                <button class="btn btn-outline-dark btn-icon rounded-circle swiper-prev p-0"><i class="fa-solid fa-chevron-right"></i></button>
+                <button class="btn btn-outline-dark btn-icon rounded-circle swiper-next p-0"><i class="fa-solid fa-chevron-left"></i></button>
+            </div>
+        </div>
+        
+        <div class="swiper mySwiper" data-aos="fade-up" data-aos-delay="200">
+            <div class="swiper-wrapper py-2">
+                <div class="swiper-slide">
+                    <div class="product-card-modern h-100">
+                        <div class="color-options">
+                            <span class="color-dot" style="background-color: #98fb98;"></span>
+                            <span class="color-dot" style="background-color: #333;"></span>
+                        </div>
+                        <div class="img-container mb-3">
+                            <img src="/Source/galaxy-s23-fe-cream-front.jpg" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">سامسونگ</span>
+                            <h6 class="fw-bold text-truncate">گلکسی S23 FE</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۲۲,۰۰۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern h-100">
+                        <div class="color-options">
+                            <span class="color-dot" style="background-color: #000;"></span>
+                            <span class="color-dot" style="background-color: #800080;"></span>
+                        </div>
+                        <div class="img-container mb-3">
+                            <img src="/Source/Redemi.webp" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">شیائومی</span>
+                            <h6 class="fw-bold text-truncate">ردمی نوت ۱۳ پرو</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۱۲,۵۰۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern h-100">
+                         <div class="color-options">
+                            <span class="color-dot" style="background-color: #c0c0c0;"></span>
+                            <span class="color-dot" style="background-color: #555;"></span>
+                        </div>
+                        <div class="img-container mb-3">
+                            <img src="/Source/macbook.png" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">اپل</span>
+                            <h6 class="fw-bold text-truncate">مک‌بوک ایر M2</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۵۵,۰۰۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern h-100">
+                        <div class="color-options">
+                            <span class="color-dot" style="background-color: #0d6efd;"></span>
+                            <span class="color-dot" style="background-color: #ff69b4;"></span>
+                        </div>
+                        <div class="img-container mb-3">
+                            <img src="/Source/ipadpng.jpg" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">اپل</span>
+                            <h6 class="fw-bold text-truncate">آیپد نسل ۱۰</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۱۸,۰۰۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern h-100">
+                         <div class="color-options">
+                            <span class="color-dot" style="background-color: #555;"></span>
+                            <span class="color-dot" style="background-color: #fff;"></span>
+                        </div>
+                        <div class="img-container mb-3">
+                            <img src="/Source/Budsz2.png" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">سامسونگ</span>
+                            <h6 class="fw-bold text-truncate">گلکسی بادز ۲ پرو</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn-icon shadow-sm"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۵,۵۰۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW BANNER: Cases & Covers -->
+    <section class="container pb-5" data-aos="fade-up">
+        <div class="protection-banner p-4 p-lg-5">
+            <div class="row align-items-center">
+                <div class="col-lg-8 text-center text-lg-start mb-4 mb-lg-0">
+                    <span class="badge bg-white text-success mb-3 px-3 py-1 rounded-pill fw-bold">اکسسوری</span>
+                    <h2 class="text-white fw-black mb-3">تنوع بی‌نظیر قاب و کاور</h2>
+                    <p class="text-white-50 lead mb-4">از قاب‌های سیلیکونی رنگارنگ تا گاردهای ضدضربه نظامی. استایل گوشی‌تو با لباست ست کن!</p>
+                    <a href="#" class="btn btn-light text-success shadow-sm fw-bold">
+                        مشاهده کالکشن <i class="fa-solid fa-arrow-left me-2"></i>
+                    </a>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <img src="/Source/Gemini_Generated_Image_esi127esi127esi1.png" class="img-fluid protection-img" alt="Cases">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Slider -->
+    <section class="container pb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4" data-aos="fade-up">
+            <h3 class="fw-bold">جدیدترین گاردهای محافظ</h3>
+            <div class="swiper-nav-btns d-flex gap-2">
+                <button class="btn btn-outline-dark btn-icon rounded-circle case-prev"><i class="fa-solid fa-chevron-right"></i></button>
+                <button class="btn btn-outline-dark btn-icon rounded-circle case-next"><i class="fa-solid fa-chevron-left"></i></button>
+            </div>
+        </div>
+        
+        <div class="swiper caseSwiper" data-aos="fade-up" data-aos-delay="200">
+            <div class="swiper-wrapper py-2">
+                <div class="swiper-slide">
+                    <div class="product-card-modern position-relative h-100 p-3">
+                        <div class="color-options">
+                            <span class="color-dot" style="background-color: #ff0000;"></span>
+                            <span class="color-dot" style="background-color: #0000ff;"></span>
+                        </div>
+                        <div class="img-container text-center mb-3">
+                            <img src="/Source/Blue iphone.jpg" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">سیلیکونی</span>
+                            <h6 class="fw-bold text-truncate">قاب سیلیکونی آیفون ۱۳</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn btn-sm btn-dark rounded-circle btn-icon"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۲۵۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern position-relative h-100 p-3">
+                         <div class="color-options">
+                            <span class="color-dot" style="background-color: #8b4513;"></span>
+                            <span class="color-dot" style="background-color: #d2691e;"></span>
+                        </div>
+                        <div class="img-container text-center mb-3">
+                            <img src="/Source/i24l.png" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">چرم</span>
+                            <h6 class="fw-bold text-truncate">کاور چرمی سامسونگ S24</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn btn-sm btn-dark rounded-circle btn-icon"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۹۵۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern position-relative h-100 p-3">
+                        <div class="color-options">
+                            <span class="color-dot" style="background-color: rgba(255,255,255,0.8); border: 1px solid #ccc;"></span>
+                        </div>
+                        <div class="img-container text-center mb-3">
+                            <img src="/Source/shaom.webp" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">شفاف</span>
+                            <h6 class="fw-bold text-truncate">گارد ژله‌ای شفاف شیائومی</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn btn-sm btn-dark rounded-circle btn-icon"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۱۵۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern position-relative h-100 p-3">
+                         <div class="color-options">
+                            <span class="color-dot" style="background-color: #556b2f;"></span>
+                            <span class="color-dot" style="background-color: #000;"></span>
+                        </div>
+                        <div class="img-container text-center mb-3">
+                            <img src="/Source/nik.png" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">ضدضربه</span>
+                            <h6 class="fw-bold text-truncate">گارد آرمور نیلکین</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn btn-sm btn-dark rounded-circle btn-icon"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۶۵۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card-modern position-relative h-100 p-3">
+                         <div class="color-options">
+                            <span class="color-dot" style="background-color: #fff; border: 1px solid #ccc;"></span>
+                        </div>
+                        <div class="img-container text-center mb-3">
+                            <img src="/Source/TELIGMAGIP1561PT_PAN_1.webp" class="img-fluid" alt="Product">
+                        </div>
+                        <div class="card-details">
+                            <span class="badge bg-light text-dark mb-2">مگ‌سیف</span>
+                            <h6 class="fw-bold text-truncate">قاب مگ‌سیف دار آیفون ۱۵</h6>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <button class="btn btn-sm btn-dark rounded-circle btn-icon"><i class="fa-solid fa-plus"></i></button>
+                                <span class="price fw-bold text-primary">۱,۲۰۰,۰۰۰ ت</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features-section-wrapper py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-box h-100">
+                        <i class="fa-solid fa-truck-fast text-primary display-5 mb-3"></i>
+                        <h6 class="fw-bold">ارسال سریع</h6>
+                        <p class="small text-muted mb-0">تحویل ۲۴ ساعته در تهران</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-box h-100">
+                        <i class="fa-solid fa-certificate text-primary display-5 mb-3"></i>
+                        <h6 class="fw-bold">ضمانت اصالت</h6>
+                        <p class="small text-muted mb-0">تضمین ۱۰۰٪ کالاها</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-box h-100">
+                        <i class="fa-solid fa-headset text-primary display-5 mb-3"></i>
+                        <h6 class="fw-bold">پشتیبانی ۲۴/۷</h6>
+                        <p class="small text-muted mb-0">پاسخگویی در تمام روزها</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-box h-100">
+                        <i class="fa-regular fa-credit-card text-primary display-5 mb-3"></i>
+                        <h6 class="fw-bold">پرداخت امن</h6>
+                        <p class="small text-muted mb-0">درگاه‌های بانکی معتبر</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white pt-5 pb-4 border-top">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-black text-primary mb-3">ماهان شاپ</h5>
+                    <p class="text-muted small lh-lg">فروشگاه تخصصی موبایل و لوازم جانبی با تمرکز بر اصالت و کیفیت. ما تجربه‌ی خریدی متفاوت را برای شما رقم می‌زنیم.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3">خرید</h6>
+                    <ul class="list-unstyled footer-menu small">
+                        <li><a href="#">موبایل</a></li>
+                        <li><a href="#">لوازم جانبی</a></li>
+                        <li><a href="#">تخفیف‌ها</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="fw-bold mb-3">خدمات</h6>
+                    <ul class="list-unstyled footer-menu small">
+                        <li><a href="#">پشتیبانی</a></li>
+                        <li><a href="#">رویه بازگردانی</a></li>
+                        <li><a href="#">سوالات متداول</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">ما را دنبال کنید</h6>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-5 pt-3 border-top">
+                <div class="col-md-6 text-center text-md-end small text-muted">
+                    © ۲۰۲۵ کلیه حقوق متعلق به ماهان شاپ است.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
